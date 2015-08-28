@@ -1,9 +1,9 @@
 # General information about Research in Computational Linguistics
 
-LIN 389C Research in Computational Linguistics
-Fall 2015
-Meeting: Friday 2-5pm, Compling Lab				
-Baldridge Tue 3-5, Fri 1-2	
+* LIN 389C Research in Computational Linguistics
+* Fall 2015
+* Meeting: Friday 2-5pm, Compling Lab				
+* Course organizer: Baldridge. Office hours: Tue 3-5, Fri 1-2	
 
 ## Course Purpose:
 To teach about, encourage, and give students time for research. Also to establish vertical cohorts among students interested in the same subfield.
