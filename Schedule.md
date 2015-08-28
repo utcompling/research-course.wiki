@@ -1,5 +1,7 @@
 # Course Outline Fall 2015:
+
 | Date | Topic |
+| ---- | ---- |
 | 8/28 | Introduction: Discussion of course goals and structure; presentation of all participants and their research interests; faculty presentations of their most recent work and interests
 | 9/4 | What’s Happening in Computational Linguistics: Baldridge, Erk
 
