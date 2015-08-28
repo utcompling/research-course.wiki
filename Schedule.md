@@ -2,7 +2,7 @@
 
 Date | Topic 
 ---- | ---- 
-8/28 | Introduction: Discussion of course goals and structure; presentation of all participants and their research interests; faculty presentations of their most recent work and interests
+8/28 | Introduction: Discussion of course goals and structure; presentation of all participants and their research interests; faculty discuss their most recent work and interests
 9/4 | What’s Happening in Computational Linguistics: Baldridge, Erk
 9/11 | Show and Tell:  Alex, Islam, Joey, Pengxiang, Stephen
 9/18 | Show and Tell: Chris, Grant, Jason M. Dissertation practice talk: Ben
