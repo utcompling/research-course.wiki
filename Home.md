@@ -4,6 +4,7 @@
 * Fall 2015
 * Meeting: Friday 2-5pm, Compling Lab				
 * Course organizer: Baldridge. Office hours: Tue 3-5, Fri 1-2	
+* Course [[schedule]]
 
 ## Course Purpose:
 To teach about, encourage, and give students time for research. Also to establish vertical cohorts among students interested in the same subfield.
