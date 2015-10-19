@@ -10,10 +10,10 @@ Date | Topic
 10/2 | Fundamentals: Machine learning techniques; Visit by James Scott, DSDS & McCombs faculty.
 10/9 | Dissertation presentation: Ben Wing.
 10/16 | Fundamentals: Programming languages, toolkits, and scaling data and computation; Includes visit by Steve Blackmon.
-10/23 | What’s Happening: Historical trends in computational linguistics: Baldridge, Erk
+10/23 | Guest discussion: [Elias Ponvert](http://elias.ponvert.net) will discuss working in industry after obtaining PhD in computational linguistics.
 10/30 | Fundamentals: Practical advice: How to develop your graduate career and plan for after graduation. Courses at UT Austin outside linguistics. Internships, work/life balance, academia and industry. Blogging, social media and social coding.
 11/6 | Fundamentals: Developing a research program and writing papers and grant proposals: Erk
-11/13 | Fundamentals: Industry, entrepreneurship & ethics: Baldridge. Includes visit by Elias Ponvert to discuss working in industry after obtaining PhD in computational linguistics.
-11/20 | What’s Happening: Deep learning: Baldridge, Erk
+11/13 | Fundamentals: Industry, entrepreneurship & ethics: Baldridge.
+11/20 | What’s Happening: Historical trends in computational linguistics, including deep learning: Baldridge, Erk
 11/27 | THANKSGIVING, NO CLASS
 12/4 | Dissertation progress report: Jason Mielens
