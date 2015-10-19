@@ -11,7 +11,7 @@
 # Keeping track of it all
 * Create a document-- spreadsheet is recommended 
 * Capture the most important info after you read each study, such as:
-* * doi
+   * doi
 
 
 # Writing it down
