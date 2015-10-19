@@ -25,6 +25,7 @@
    * other relevant info you want to compare
 
 ## Writing it down
+* Start writing as soon as you can
 * Choose a tool that lets you version and collaborate easily, such as:
    * [Overleaf](http://overleaf.com)
        * PROs: easy to collaborate simultaneously, has a built-in LaTex compiler, has ACL templates
