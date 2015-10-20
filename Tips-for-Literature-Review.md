@@ -2,6 +2,7 @@
 * [ACL Anthology](http://www.aclweb.org/anthology/)
 * [Google Scholar](http://scholar.google.com)
 * [ICART](http://www.icaart.org/Abstracts.aspx)
+* [Arxiv](http://arxiv.org) - becoming common practice for upcoming publications
 
 ## Accessing the article 
 * If you're on campus, you'll automatically get access to most journals
