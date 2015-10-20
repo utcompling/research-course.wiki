@@ -24,6 +24,10 @@
    * shortcomings
    * other relevant info you want to compare
 
+Most people will refer to papers by their citation, e.g. (Baroni and Zamporelli, 2010), or (Levy et al., 2015). You should know these by memory, at least for anything you may cite yourself.
+
+Keeping a well-formatted bibtex file is also highly recommended; it helps in quickly inserting citations when writing your own papers. If you keep notes for each paper in an extra bibtex comment field, then your literature reviews can practically write themselves. As an example: Peter Stone's most cited paper is a thorough literature review that he wrote by just expanding on his BibTex comments!
+
 ## Writing it down
 * Start writing as soon as you can
 * Choose a tool that lets you version and collaborate easily, such as:
@@ -33,3 +37,9 @@
    * [Bit Bucket](https://bitbucket.org)
        * PROs: it's private, better versioning, have your code and doc in the same place
        * CONs: manual merge required if collaborating on the same section of a document, doesn't have built-in LaTex compiler?
+   * [Github](https://github.com)
+       * PROs: the common standard in distributing code
+       * CONs: only five private repositories (with .edu email); no latex compiler
+   * Dropbox
+       * PROs: pretty much everyone has one. Very easily to collaborate; used by Ray and his group
+       * CONs: no conflict resolution, so you need to send emails to each other for "locking X.tex"
