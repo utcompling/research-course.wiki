@@ -39,7 +39,7 @@ Keeping a well-formatted bibtex file is also highly recommended; it helps in qui
        * PROs: it's private, better versioning, have your code and doc in the same place
        * CONs: manual merge required if collaborating on the same section of a document, doesn't have built-in LaTex compiler?
    * [Github](https://github.com)
-       * PROs: the common standard in distributing code
+       * PROs: the common standard in distributing/collaborating code
        * CONs: only five private repositories (with .edu email); no latex compiler
    * Dropbox
        * PROs: pretty much everyone has one. Very easily to collaborate; used by Ray and his group
