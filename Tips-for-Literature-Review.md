@@ -4,6 +4,8 @@
 * [ICART](http://www.icaart.org/Abstracts.aspx)
 * [Arxiv](http://arxiv.org) - becoming common practice for upcoming publications
 
+[The top 10 NLP conferences](http://idibon.com/top-nlp-conferences-journals/) - a pragmatic and specific guide for evaluating NLP papers, by Rob Munro.
+
 ## Accessing the article 
 * If you're on campus, you'll automatically get access to most journals
 * If you're off campus, add this to your url after the .com: _ezproxy.lib.utexas.edu_ and you should get prompted to enter your eid and password.
