@@ -1,7 +1,7 @@
 ## Sources
 * [ACL Anthology](http://www.aclweb.org/anthology/)
 * [Google Scholar](http://scholar.google.com)
-* [ICART](http://www.icaart.org/Abstracts.aspx)
+* [ICAART](http://www.icaart.org/Abstracts.aspx)
 * [Arxiv](http://arxiv.org) - becoming common practice for upcoming publications
 
 [The top 10 NLP conferences](http://idibon.com/top-nlp-conferences-journals/) - a pragmatic and specific guide for evaluating NLP papers, by Rob Munro.
