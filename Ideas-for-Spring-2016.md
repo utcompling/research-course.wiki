@@ -15,3 +15,4 @@ Semi-ordered list of topics we'd like to cover in the Spring 2016 research cours
 ### Resources:
 * [Jason's Applied NLP course]( http://nlp-s11.utcompling.com)
 * [Andrew Ng's Machine Learning course at Stanford](http://cs229.stanford.edu) (not the coursera course)
+* [Metacademy]( https://www.metacademy.org) gives you a roadmap of what you need to learn before understanding a concept, with links to other resources
