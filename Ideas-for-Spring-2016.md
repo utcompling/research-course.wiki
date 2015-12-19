@@ -5,12 +5,12 @@ Semi-ordered list of topics we'd like to cover in the Spring 2016 research cours
     * Determinants
     * Eigenvectors + EigenValues
     * Singular Value Decomposition     
-* Probabilities
+* Probabilities & Statistics
     * Discrete Distributions
     * Multinomial Logit/Probit 
     * Chain Rule
-
-
+    * Bayesian statistics:
+        * Posterior/prior probability 
 
 ### Resources:
 * [Jason's Applied NLP course]( http://nlp-s11.utcompling.com)
