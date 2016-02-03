@@ -17,3 +17,5 @@ Date | Topic
 11/20 | What’s Happening: Historical trends in computational linguistics, including deep learning: Baldridge, Erk
 11/27 | THANKSGIVING, NO CLASS
 12/4 | Dissertation progress report: Jason Mielens
+
+# [Course outline Spring 2016](http://www.katrinerk.com/courses/lin-389c-research-in-computational-linguistics/lin-389c-schedule)
